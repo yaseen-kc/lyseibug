@@ -11,10 +11,10 @@ export default function WhyUs() {
         <div className="grid items-start gap-10 lg:grid-cols-2 lg:gap-16">
           {/* Left: copy and list */}
           <div className="mx-auto max-w-2xl text-center lg:mx-0 lg:max-w-none lg:text-left">
-            <div className="inline-flex items-center rounded-full bg-indigo-100 px-4 py-2 text-sm font-medium text-indigo-900 mx-auto lg:mx-0">
+            <div className="inline-flex items-center text-sm font-medium text-indigo-700 mx-auto lg:mx-0">
               {WHY_US_CONTENT.badge}
             </div>
-            <h2 className="mt-5 text-3xl font-extrabold tracking-tight text-indigo-950 sm:text-4xl md:text-5xl">
+            <h2 className="mt-5 text-3xl font-bold tracking-tight text-indigo-950 sm:text-4xl md:text-5xl">
               {WHY_US_CONTENT.heading}
             </h2>
             <p className="mt-4 max-w-xl text-base leading-7 text-slate-600 sm:text-lg">
@@ -45,16 +45,6 @@ export default function WhyUs() {
 
           {/* Right: image with dotted background */}
           <div className="relative h-full">
-            <div
-              aria-hidden
-              className="pointer-events-none absolute -right-6 -top-6 -z-10 hidden h-[92%] w-[92%] rounded-3xl md:block"
-              style={{
-                backgroundImage:
-                  "radial-gradient(circle at 1px 1px, rgba(2,6,23,.12) 1px, transparent 0)",
-                backgroundSize: "14px 14px",
-              }}
-            />
-
             <div className="overflow-hidden rounded-3xl border border-gray-200 shadow-sm">
               <Image
                 src={WHY_US_CONTENT.image.src}

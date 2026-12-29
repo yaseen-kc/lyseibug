@@ -16,7 +16,7 @@ export default function CaseStudiesIndex() {
   );
 
   return (
-    <div className="min-h-screen bg-[#0b0a0a] font-sans text-white">
+    <div className="min-h-screen bg-[#0b0a0a] text-white">
       <section className="px-4 pb-[72px] pt-[152px]">
         <div className="mx-auto max-w-[1032px]">
           <h1 className="text-[40px] font-semibold leading-[1.28] tracking-[-0.4px] max-[991px]:text-[32px]">

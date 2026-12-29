@@ -9,7 +9,7 @@ export default function ServicesDetailHero({ content }: Props) {
       <div className="relative mx-auto max-w-7xl px-4 pt-10 pb-6 sm:px-6 md:pt-16 md:pb-10 lg:pt-20 lg:pb-14">
         {/* Badge */}
         <div className="mb-6 flex justify-start sm:mb-8">
-          <div className="inline-flex items-center rounded-full bg-indigo-100 px-4 py-2 text-sm font-medium text-indigo-900">
+          <div className="inline-flex items-center text-sm font-medium text-indigo-700">
             {content.badge}
           </div>
         </div>
@@ -18,7 +18,7 @@ export default function ServicesDetailHero({ content }: Props) {
         <div className="grid grid-cols-1 items-center gap-10 md:grid-cols-2 md:gap-12">
           {/* Left copy */}
           <div>
-            <h1 className="text-3xl font-extrabold tracking-tight text-indigo-950 sm:text-5xl md:text-6xl">
+            <h1 className="text-3xl font-bold tracking-tight text-indigo-950 sm:text-5xl md:text-6xl">
               {content.title.line1}
               <br className="hidden sm:block" /> {content.title.line2}
             </h1>
@@ -29,15 +29,6 @@ export default function ServicesDetailHero({ content }: Props) {
 
           {/* Right image with dotted backdrop */}
           <div className="relative">
-            <div
-              aria-hidden
-              className="pointer-events-none absolute -right-10 -top-10 -z-10 hidden h-[360px] w-[520px] rounded-3xl sm:block md:h-[420px] md:w-[620px]"
-              style={{
-                backgroundImage:
-                  "radial-gradient(circle at 1px 1px, rgba(2,6,23,.12) 1px, transparent 0)",
-                backgroundSize: "14px 14px",
-              }}
-            />
             <div className="overflow-hidden rounded-3xl border border-slate-200 shadow-sm">
               <Image
                 src={content.image.src}

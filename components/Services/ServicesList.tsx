@@ -35,7 +35,7 @@ export default function ServicesList() {
             >
               {/* Text */}
               <div>
-                <div className="mb-4 inline-flex h-10 w-10 items-center justify-center rounded-full bg-indigo-900 text-white shadow md:h-12 md:w-12">
+                <div className="mb-4 inline-flex h-10 w-10 items-center justify-center rounded-lg bg-indigo-900 text-white shadow md:h-12 md:w-12">
                   {(() => {
                     const Icon = icons[index] ?? Search;
                     return <Icon className="h-5 w-5" />;
@@ -49,7 +49,7 @@ export default function ServicesList() {
                 </p>
                 <Link
                   href={`/services/${item.slug}`}
-                  className="mt-4 inline-flex items-center rounded-full border border-indigo-900 bg-white px-5 py-2 text-sm font-semibold text-indigo-900 shadow-sm transition-colors hover:bg-indigo-50"
+                  className="mt-4 inline-flex items-center rounded-lg border border-indigo-900 bg-white px-5 py-2 text-sm font-semibold text-indigo-900 shadow-sm transition-colors hover:bg-indigo-50"
                 >
                   Learn more
                 </Link>
@@ -57,15 +57,6 @@ export default function ServicesList() {
 
               {/* Image */}
               <div className="relative">
-                <div
-                  aria-hidden
-                  className="pointer-events-none absolute -inset-3 -z-10 rounded-3xl"
-                  style={{
-                    backgroundImage:
-                      "radial-gradient(circle at 1px 1px, rgba(2,6,23,.12) 1px, transparent 0)",
-                    backgroundSize: "10px 10px",
-                  }}
-                />
                 <div className="overflow-hidden rounded-2xl border border-gray-200 shadow-sm">
                   <Image
                     src={item.image.src}

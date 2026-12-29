@@ -51,13 +51,13 @@ export default function OurApproach({ content: C }: Props) {
           <div className="mt-8 flex flex-col gap-4 sm:flex-row sm:items-center">
             <Link
               href={C.cta.primary.href}
-              className="inline-flex items-center justify-center rounded-full bg-indigo-900 px-8 py-3 font-semibold text-white shadow-sm hover:bg-indigo-800"
+              className="inline-flex items-center justify-center rounded-lg bg-indigo-900 px-8 py-3 font-semibold text-white shadow-sm hover:bg-indigo-800"
             >
               {C.cta.primary.label}
             </Link>
             <Link
               href={C.cta.secondary.href}
-              className="inline-flex items-center justify-center rounded-full border border-indigo-900 px-8 py-3 font-semibold text-indigo-900 hover:bg-indigo-50"
+              className="inline-flex items-center justify-center rounded-lg border border-indigo-900 px-8 py-3 font-semibold text-indigo-900 hover:bg-indigo-50"
             >
               {C.cta.secondary.label}
             </Link>

@@ -44,20 +44,17 @@ export default function FaqPage() {
         className="relative overflow-hidden border-b border-gray-200/60"
         style={{
           backgroundColor: "#e8f0ff",
-          backgroundImage:
-            "radial-gradient(circle at 1px 1px, rgba(2,6,23,.08) 1px, transparent 0)",
-          backgroundSize: "22px 22px",
         }}
       >
         <div className="relative mx-auto max-w-7xl px-4 py-16 sm:px-6 md:py-24 lg:py-28">
           <div className="mb-8 flex justify-center">
-            <div className="inline-flex items-center gap-2 rounded-full bg-white px-4 py-1.5 text-sm font-medium text-slate-700 shadow-sm">
+            <div className="inline-flex items-center gap-2 text-sm font-medium text-slate-600">
               {FAQ_CONTENT.badge}
             </div>
           </div>
 
           <div className="text-center">
-            <h1 className="text-3xl font-extrabold tracking-tight text-indigo-950 sm:text-4xl md:text-5xl">
+            <h1 className="text-3xl font-bold tracking-tight text-indigo-950 sm:text-4xl md:text-5xl">
               {FAQ_CONTENT.heading}
             </h1>
             <p className="mx-auto mt-4 max-w-2xl text-base leading-7 text-slate-700">

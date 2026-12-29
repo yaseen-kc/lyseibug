@@ -43,20 +43,17 @@ export default function Services() {
       className="relative overflow-hidden border-y border-gray-200/60"
       style={{
         backgroundColor: "#e8f0ff",
-        backgroundImage:
-          "radial-gradient(circle at 1px 1px, rgba(2,6,23,.08) 1px, transparent 0)",
-        backgroundSize: "22px 22px",
       }}
     >
       <div className="relative mx-auto max-w-7xl px-4 py-16 sm:px-6 md:py-24 lg:py-28">
         <div className="mb-8 flex justify-center">
-          <div className="inline-flex items-center gap-2 rounded-full bg-white px-4 py-1.5 text-sm font-medium text-slate-700 shadow-sm">
+          <div className="inline-flex items-center gap-2 text-sm font-medium text-slate-600">
             {SERVICES_CONTENT.badge}
           </div>
         </div>
 
         <div className="text-center">
-          <h2 className="text-3xl font-extrabold tracking-tight text-indigo-950 sm:text-4xl md:text-5xl">
+          <h2 className="text-3xl font-bold tracking-tight text-indigo-950 sm:text-4xl md:text-5xl">
             {SERVICES_CONTENT.heading}
           </h2>
           <p className="mx-auto mt-4 max-w-2xl text-base leading-7 text-slate-700">
@@ -69,9 +66,9 @@ export default function Services() {
           {services.map((service) => (
             <article
               key={service.title}
-              className="relative rounded-2xl border border-gray-200 bg-white p-6 shadow-sm transition-transform hover:-translate-y-0.5 md:p-7"
+              className="relative rounded-2xl border border-gray-200 bg-white p-6 shadow-sm transition-colors md:p-7"
             >
-              <div className="pointer-events-none absolute left-0 -top-5 md:-left-5 flex h-12 w-12 items-center justify-center rounded-full bg-indigo-900 text-white shadow">
+              <div className="pointer-events-none absolute left-0 -top-5 md:-left-5 flex h-12 w-12 items-center justify-center rounded-lg bg-indigo-900 text-white shadow">
                 <service.icon className="h-6 w-6" />
               </div>
 
@@ -105,7 +102,7 @@ export default function Services() {
         <div className="mt-12 flex justify-center md:mt-14">
           <Link
             href={SERVICES_CONTENT.viewAll.href}
-            className="rounded-full border border-indigo-900 bg-white px-6 py-3 text-sm font-semibold text-indigo-900 shadow-sm transition-colors hover:bg-indigo-50 md:px-8 md:py-4 md:text-base"
+            className="rounded-lg border border-indigo-900 bg-white px-6 py-3 text-sm font-semibold text-indigo-900 shadow-sm transition-colors hover:bg-indigo-50 md:px-8 md:py-4 md:text-base"
           >
             {SERVICES_CONTENT.viewAll.label}
           </Link>
