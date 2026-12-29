@@ -199,6 +199,77 @@ export const CLIENTS_DATA: ClientData[] = [
     caseStudyUrl: "/case-studies/adorables",
     coverImage: "/clients/ci-adorables.png",
   },
+  // universal rubber belt manufacturing
+  {
+    id: "universal-rubber-belt",
+    name: "Universal Rubber Belt Manufacturing",
+    fundingAmount: "Manufacturing ERP Implementation",
+    websiteUrl: "#",
+    description:
+      "Connected manufacturing ERP platform covering production planning, inventory, UAE VAT and payroll, procurement, and sales, with a machinery API integration service that syncs production data into ERPNext.",
+    tags: {
+      industry: "Industrial Rubber & Belt Manufacturing",
+      country: "UAE",
+      fundingStage: "Enterprise",
+    },
+    filterTags: [
+      "ERP",
+      "Accounting",
+      "HRMS",
+      "Manufacturing",
+      "Stock Management",
+    ],
+    caseStudyUrl: "/case-studies/universal-rubber-belt",
+    coverImage: "/clients/ci-universal.png",
+    logo: "/clients/universal-logo.webp",
+  },
+  // fajy advertising
+  {
+    id: "fajy-advertising",
+    name: "FAJY Advertising",
+    fundingAmount: "Signage ERP Implementation",
+    websiteUrl: "https://fajyadvertising.com/",
+    description:
+      "Connected ERP for custom signage projects covering CRM and dimension-based quoting, material planning, procurement, workshop fabrication, installation, and VAT-compliant finance.",
+    tags: {
+      industry: "Commercial Signage Manufacturing & Installation",
+      country: "Saudi Arabia",
+      fundingStage: "Enterprise",
+    },
+    filterTags: [
+      "ERP",
+      "Accounting",
+      "Manufacturing",
+      "Stock Management",
+    ],
+    caseStudyUrl: "/case-studies/fajy-advertising",
+    coverImage: "/clients/ci-fajy.png",
+    logo: "/clients/fajy-logo.png",
+  },
+  // al hawy
+  {
+    id: "al-hawy",
+    name: "AL Hawy",
+    fundingAmount: "ERPNext & Custom POS",
+    websiteUrl: "#",
+    description:
+      "Connected ERP and custom POS platform for auto spare parts retail and wholesale, covering counter billing, spare parts inventory, purchasing, VAT accounting, and customer operations.",
+    tags: {
+      industry: "Auto Spare Parts Retail & Wholesale",
+      country: "Saudi Arabia",
+      fundingStage: "Enterprise",
+    },
+    filterTags: [
+      "ERP",
+      "Accounting",
+      "Retail",
+      "POS",
+      "Stock Management",
+    ],
+    caseStudyUrl: "/case-studies/al-hawy",
+    coverImage: "/clients/ci-alhawy.png",
+    logo: "/clients/alhawy-logo.jpg",
+  },
   // // ib trading
   // {
   //   id: "ib-trading",
