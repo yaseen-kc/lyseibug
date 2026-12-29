@@ -10,11 +10,6 @@ function NumberBadge({ index }: { index: number }) {
     <div
       aria-hidden
       className="relative inline-flex h-24 w-24 items-center justify-center rounded-full"
-      style={{
-        backgroundImage:
-          "radial-gradient(circle at 2px 2px, rgba(2,6,23,.15) 1.5px, transparent 0)",
-        backgroundSize: "14px 14px",
-      }}
     >
       <div className="flex h-12 w-12 items-center justify-center rounded-full border-2 border-indigo-900 bg-white text-base font-semibold text-indigo-900">
         {index}
@@ -43,13 +38,13 @@ export default function ServicesProcess() {
     <section className="relative overflow-hidden bg-white">
       <div className="relative mx-auto max-w-7xl px-4 pt-16 pb-0 sm:px-6 md:pt-24 lg:pt-28">
         <div className="mb-6 flex justify-center sm:mb-8">
-          <div className="inline-flex items-center rounded-full bg-indigo-100 px-4 py-2 text-sm font-medium text-indigo-900">
+          <div className="inline-flex items-center text-sm font-medium text-indigo-700">
             {SERVICES_PROCESS_CONTENT.badge}
           </div>
         </div>
 
         <div className="text-center">
-          <h2 className="text-3xl font-extrabold tracking-tight text-indigo-950 sm:text-4xl md:text-5xl">
+          <h2 className="text-3xl font-bold tracking-tight text-indigo-950 sm:text-4xl md:text-5xl">
             {SERVICES_PROCESS_CONTENT.heading}
           </h2>
           <p className="mx-auto mt-4 max-w-2xl text-base leading-7 text-slate-700">

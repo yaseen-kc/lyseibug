@@ -12,10 +12,10 @@ export default function About() {
         <div className="grid items-center gap-10 md:grid-cols-2 lg:gap-16">
           {/* Left column: copy */}
           <div>
-            <div className="inline-flex items-center rounded-full bg-indigo-100 px-4 py-2 text-sm font-medium text-indigo-900">
+            <div className="inline-flex items-center text-sm font-medium text-indigo-700">
               {ABOUT_CONTENT.badge}
             </div>
-            <h2 className="mt-5 text-3xl font-extrabold tracking-tight text-indigo-950 sm:text-4xl md:text-5xl">
+            <h2 className="mt-5 text-3xl font-bold tracking-tight text-indigo-950 sm:text-4xl md:text-5xl">
               {ABOUT_CONTENT.heading}
             </h2>
             <p className="mt-4 max-w-xl text-base leading-7 text-slate-600 sm:text-lg">
@@ -24,7 +24,7 @@ export default function About() {
             <div className="mt-8">
               <Link
                 href={ABOUT_CONTENT.cta.href}
-                className="inline-flex rounded-full border border-indigo-900 px-6 py-3 text-sm font-semibold text-indigo-900 transition-colors hover:bg-indigo-50 md:text-base"
+                className="inline-flex rounded-lg border border-indigo-900 px-6 py-3 text-sm font-semibold text-indigo-900 transition-colors hover:bg-indigo-50 md:text-base"
               >
                 {ABOUT_CONTENT.cta.label}
               </Link>
@@ -33,16 +33,6 @@ export default function About() {
 
           {/* Right column: image card with dotted background */}
           <div className="relative">
-            <div
-              aria-hidden
-              className="pointer-events-none absolute -right-6 -top-6 -z-10 h-[92%] w-[92%] rounded-3xl"
-              style={{
-                backgroundImage:
-                  "radial-gradient(circle at 1px 1px, rgba(2,6,23,.12) 1px, transparent 0)",
-                backgroundSize: "14px 14px",
-              }}
-            />
-
             <div className="overflow-hidden rounded-3xl border border-gray-200 shadow-sm">
               <Image
                 src={ABOUT_CONTENT.image.src}

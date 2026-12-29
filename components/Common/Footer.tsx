@@ -58,7 +58,7 @@ export default function Footer() {
                   key={s.label}
                   href={s.href}
                   aria-label={s.label}
-                  className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-gray-300 text-slate-700 transition-colors hover:bg-gray-50"
+                  className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-gray-300 text-slate-700 transition-colors hover:bg-gray-50"
                 >
                   {socialIconMap[s.label]}
                 </a>

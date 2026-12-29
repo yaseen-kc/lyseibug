@@ -11,16 +11,6 @@ export default function VisionMission() {
         <div className="grid items-start gap-10 md:grid-cols-2 lg:gap-16">
           {/* Left: image with dotted background */}
           <div className="relative order-1 md:order-none">
-            <div
-              aria-hidden
-              className="pointer-events-none absolute -left-6 -top-6 -z-10 h-[92%] w-[92%] rounded-3xl"
-              style={{
-                backgroundImage:
-                  "radial-gradient(circle at 1px 1px, rgba(2,6,23,.12) 1px, transparent 0)",
-                backgroundSize: "14px 14px",
-              }}
-            />
-
             <div className="overflow-hidden rounded-3xl border border-gray-200 shadow-sm">
               <Image
                 src={VISION_MISSION_CONTENT.image.src}

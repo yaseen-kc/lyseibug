@@ -15,7 +15,7 @@ export default function Navbar() {
     setIsMobileMenuOpen(false);
   }, [pathname]);
   return (
-    <header className="sticky top-0 z-50 border-b border-gray-200/60 bg-white/80 backdrop-blur">
+    <header className="sticky top-0 z-50 border-b border-gray-200/60 bg-white">
       <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-4 sm:px-6 lg:px-8">
         <Link
           href="/"
@@ -48,7 +48,7 @@ export default function Navbar() {
         <div className="hidden md:block">
           <a
             href="https://cal.com/lyseibug"
-            className="rounded-full border border-indigo-900 px-5 py-2 text-sm font-semibold text-indigo-900 transition-colors hover:bg-indigo-50"
+            className="rounded-lg border border-indigo-900 px-5 py-2 text-sm font-semibold text-indigo-900 transition-colors hover:bg-indigo-50"
           >
             {NAV_TEXT.getStarted}
           </a>
@@ -95,7 +95,7 @@ export default function Navbar() {
         </button>
         {/* Mobile menu overlay */}
         {isMobileMenuOpen && (
-          <div className="absolute left-0 right-0 top-full z-40 bg-white/95 backdrop-blur-md border-b border-gray-200/60 shadow-lg">
+          <div className="absolute left-0 right-0 top-full z-40 bg-white/95 border-b border-gray-200/60 shadow-lg">
             <div className="mx-auto max-w-7xl px-4 py-6 sm:px-6 lg:px-8">
               <nav className="flex flex-col gap-4">
                 {NAV_ITEMS.map((item) => (
@@ -110,7 +110,7 @@ export default function Navbar() {
               </nav>
               <a
                 href="https://cal.com/lyseibug"
-                className="mt-4 block w-full rounded-full border border-indigo-900 px-5 py-3 text-center font-semibold text-indigo-900 hover:bg-indigo-50 transition-colors"
+                className="mt-4 block w-full rounded-lg border border-indigo-900 px-5 py-3 text-center font-semibold text-indigo-900 hover:bg-indigo-50 transition-colors"
               >
                 {NAV_TEXT.getStarted}
               </a>

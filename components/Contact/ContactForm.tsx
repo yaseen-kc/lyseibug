@@ -144,7 +144,7 @@ export default function ContactForm() {
             id="message"
             name="message"
             rows={8}
-            placeholder="Hello!"
+            placeholder="Tell us about your project"
             value={values.message}
             onChange={handleChange}
             aria-invalid={Boolean(errors.message) || undefined}
@@ -162,7 +162,7 @@ export default function ContactForm() {
           <button
             type="submit"
             disabled={isSubmitting}
-            className="w-full rounded-full bg-indigo-900 px-8 py-4 text-base font-semibold text-white shadow-sm transition-colors hover:bg-indigo-800 disabled:opacity-70 md:w-auto md:px-10 md:py-4"
+            className="w-full rounded-lg bg-indigo-900 px-8 py-4 text-base font-semibold text-white shadow-sm transition-colors hover:bg-indigo-800 disabled:opacity-70 md:w-auto md:px-10 md:py-4"
           >
             {isSubmitting ? "Sending..." : "Send message"}
           </button>
@@ -214,7 +214,7 @@ export default function ContactForm() {
               <button
                 type="button"
                 onClick={() => setIsSubmitted(false)}
-                className="rounded-full bg-indigo-900 px-4 py-2 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-indigo-800"
+                className="rounded-lg bg-indigo-900 px-4 py-2 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-indigo-800"
               >
                 Close
               </button>

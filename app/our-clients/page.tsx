@@ -19,13 +19,8 @@ export default function OurClientsPage() {
     <div className="min-h-screen bg-slate-50 pb-20">
       {/* Hero Section */}
       <section className="bg-white border-b border-gray-200/60 pt-32 pb-20 px-4 sm:px-6 relative overflow-hidden">
-        <div
-          aria-hidden="true"
-          className="absolute inset-0 bg-[radial-gradient(circle_at_1px_1px,_rgba(2,6,23,0.08)_1px,_transparent_0)]"
-          style={{ backgroundSize: "22px 22px" }}
-        />
         <div className="mx-auto max-w-7xl text-center relative z-10">
-          <h1 className="text-4xl md:text-5xl lg:text-6xl font-extrabold text-indigo-950 tracking-tight mb-4">
+          <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-indigo-950 tracking-tight mb-4">
             Our clients
           </h1>
           <p className="text-lg md:text-xl text-slate-600 max-w-2xl mx-auto">
@@ -41,8 +36,8 @@ export default function OurClientsPage() {
             <button
               key={tab}
               onClick={() => setActiveTab(tab)}
-              className={`whitespace-nowrap flex-shrink-0 px-4 sm:px-5 py-2 sm:py-2.5 rounded-full text-sm font-medium transition-all duration-200 ${activeTab === tab
-                ? "bg-indigo-900 text-white shadow-md transform scale-105"
+              className={`whitespace-nowrap flex-shrink-0 px-4 sm:px-5 py-2 sm:py-2.5 rounded-lg text-sm font-medium transition-colors duration-200 ${activeTab === tab
+                ? "bg-indigo-900 text-white shadow-md "
                 : "bg-white text-slate-600 border border-gray-200 hover:bg-slate-50 hover:text-indigo-900 hover:border-indigo-200"
                 }`}
             >
@@ -58,7 +53,7 @@ export default function OurClientsPage() {
           {filteredClients.map((client) => (
             <div
               key={client.id}
-              className="bg-white rounded-3xl border border-gray-200/80 overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group flex flex-col"
+              className="bg-white rounded-3xl border border-gray-200/80 overflow-hidden shadow-sm hover:shadow-xl transition-colors duration-300 group flex flex-col"
             >
               {/* Cover Image */}
               <div className="h-48 bg-gradient-to-br from-slate-100 to-slate-200 w-full relative group-hover:opacity-95 transition-opacity">
@@ -116,7 +111,7 @@ export default function OurClientsPage() {
                         Case study
                         <FontAwesomeIcon
                           icon={faArrowRight}
-                          className="w-3 h-3 transform group-hover/link:translate-x-1 transition-transform"
+                          className="w-3 h-3 transform group-hover/link:translate-x-1 transition-colors"
                         />
                       </Link>
                     )}

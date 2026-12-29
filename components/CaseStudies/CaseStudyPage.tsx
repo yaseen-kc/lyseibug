@@ -12,14 +12,14 @@ export default function CaseStudyPage({ study }: { study: CaseStudyData }) {
   const related = CLIENTS_DATA.filter((c) => c.caseStudyUrl && c.id !== study.clientId).slice(0, 3);
 
   return (
-    <div className="bg-white font-sans text-[#212529]">
+    <div className="bg-white text-[#212529]">
       {/* Dark title block */}
       <section className="bg-[#0a0a0a] px-4 pb-[72px] pt-[152px]">
         <div className="mx-auto max-w-[1032px]">
           <span className="block text-[20px] font-medium leading-none text-[#9ba5b7]">
             Case Studies | {study.name}
           </span>
-          <h1 className="mt-[-10px] text-[30px] font-semibold leading-[1.28] tracking-[-0.4px] text-white md:text-[40px]">
+          <h1 className="mt-4 text-[30px] font-semibold leading-[1.28] tracking-[-0.4px] text-white md:text-[40px]">
             {study.headline}
           </h1>
           <div className="mt-6">
